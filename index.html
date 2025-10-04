@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elite Threads Textile Co.</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.6;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #34495e;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #1abc9c;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .companies {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .company-logo {
+      flex: 1 1 150px;
+      background: #ecf0f1;
+      padding: 10px;
+      text-align: center;
+      border-radius: 5px;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+      }
+
+      .companies {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Elite Threads Textile Co.</h1>
+    <p>Crafting excellence in every fiber. Welcome to our world of premium threads.</p>
+  </header>
+
+  <nav>
+    <a href="#quality">Thread Quality</a>
+    <a href="#types">Types of Threads</a>
+    <a href="#clients">Our Clients</a>
+    <a href="#success">Order Success Rate</a>
+    <a href="#contact">Contact Us</a>
+  </nav>
+
+  <div class="container">
+    <section id="quality" class="card">
+      <h2>Thread Quality</h2>
+      <p>We use high-tensile, eco-friendly, and colorfast threads that meet international standards. Each batch is tested for durability, sheen, and consistency to ensure flawless production.</p>
+    </section>
+
+    <section id="types" class="card">
+      <h2>Types of Threads</h2>
+      <ul>
+        <li>Cotton Threads – Soft, breathable, and ideal for garments.</li>
+        <li>Polyester Threads – Strong, stretch-resistant, and vibrant.</li>
+        <li>Silk Threads – Luxurious finish for premium textiles.</li>
+        <li>Nylon Threads – High elasticity and durability for industrial use.</li>
+      </ul>
+    </section>
+
+    <section id="clients" class="card">
+      <h2>Previous Companies We've Worked With</h2>
+      <div class="companies">
+        <div class="company-logo">Zara</div>
+        <div class="company-logo">H&M</div>
+        <div class="company-logo">Levi's</div>
+        <div class="company-logo">Nike</div>
+        <div class="company-logo">Adidas</div>
+      </div>
+    </section>
+
+    <section id="success" class="card">
+      <h2>Order Success Rate</h2>
+      <p id="successRate">Loading success rate...</p>
+    </section>
+  </div>
+
+  <footer id="contact">
+    <p>&copy; 2025 Elite Threads Textile Co. | Karachi, Pakistan | Contact: info@elitethreads.com</p>
+  </footer>
+
+  <script>
+    // Simulate dynamic success rate
+    const successRate = document.getElementById("successRate");
+    const rate = Math.floor(Math.random() * 5) + 95;
+    successRate.textContent = `We proudly maintain a ${rate}% order success rate across all global shipments.`;
+  </script>
+</body>
+</html>
